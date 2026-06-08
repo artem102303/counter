@@ -1,0 +1,22 @@
+.app-container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.counter h2 {
+  font-size: 60px;
+}
+
+input {
+  padding: 6px;
+  margin: 10px;
+  width: 80px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
